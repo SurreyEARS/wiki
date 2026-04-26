@@ -15,7 +15,7 @@ favicon_ico: "/media/favicon.ico"
 
 aux_links:
   SU Site: 
-    https://surreyunion.org/EARS
+    https://surreyunion.org/your-activity/clubs-and-societies-a-z/ears
   GitHub:
     https://github.com/SurreyEARS
   Linktree:
@@ -30,7 +30,7 @@ callouts:
   info:
     color: green
  
-footer_content: "Copyright © 2025 Surrey EARS"
+footer_content: "Copyright © 2026 Surrey EARS"
 
 plugins:
  - jekyll-remote-theme
